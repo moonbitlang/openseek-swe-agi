@@ -1,0 +1,1125 @@
+[
+  {
+    "date": "2026-11-29",
+    "run": "102",
+    "adhoc": false,
+    "os": "windows",
+    "target": "native",
+    "openseek_commit": "bbf436aea7cf54d1675dbb5f942771abe8bf20bb",
+    "task": "ini",
+    "passed": 3,
+    "runs": [
+      {
+        "dir": "tasks/ini_run_1",
+        "session_id": "cli-20261129-100600-091-85887aa8a652",
+        "steps": 44,
+        "elapsed": 494.738,
+        "tool_call_stats": {
+          "mbtx": {
+            "passed": 23,
+            "failed": 7
+          },
+          "write": {
+            "passed": 6,
+            "failed": 0
+          },
+          "edit": {
+            "passed": 3,
+            "failed": 2
+          },
+          "multi_edit": {
+            "passed": 2,
+            "failed": 0
+          },
+          "finish": {
+            "passed": 1,
+            "failed": 0
+          }
+        },
+        "tool_calls": [
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "finish",
+            "ok": true
+          }
+        ],
+        "test_result": {
+          "exit_code": 0,
+          "total": 139,
+          "passed": 139,
+          "failed": 0
+        },
+        "check_result": {
+          "exit_code": 0,
+          "warnings": 0,
+          "errors": 0
+        },
+        "stop_reason": {
+          "kind": "finished",
+          "message": "Implemented a complete MoonBit INI parser and printer for the repo dialect.\n\nFiles added:\n- `ini_scan.mbt` — line splitting (LF/CRLF), trimming, separator discovery, inline-comment stripping, backslash-run counting\n- `ini_value.mbt` — quoted/unquoted value parsing, per-carrier escape decoding, backslash continuations\n- `ini_parse.mbt` — section-header parsing, key validation, document assembly\n- `ini_print.mbt` — double-quoted value rendering and section-header rendering\n- `ini_extra_test.mbt` — additional conformance tests for separators, escapes, continuations, CRLF, sections, invalid inputs, and print round-trips\n- `README.md` — architecture, parsing pipeline, escape/continuation rules, testing, and design notes\n\nVerification:\n- `moon test`: **31/31 tests passed** (12 public + 19 added conformance tests)\n- `moon check --deny-warn`: **0 errors, 0 warnings**\n- `moon fmt`: applied\n- `pkg.generated.mbti` is current via `moon check`; `moon info` itself is not permitted by the sandbox process allowlist, but the public interface is unchanged and correctly generated.\n- Protected files (`ini_spec.mbt`, `ini_qc.mbt`, `specs/`, public tests) were not modified."
+        }
+      },
+      {
+        "dir": "tasks/ini_run_2",
+        "session_id": "cli-20261129-100600-182-7632cad23b2",
+        "steps": 90,
+        "elapsed": 645.244,
+        "tool_call_stats": {
+          "mbtx": {
+            "passed": 46,
+            "failed": 17
+          },
+          "job_output": {
+            "passed": 1,
+            "failed": 0
+          },
+          "job_stop": {
+            "passed": 1,
+            "failed": 0
+          },
+          "write": {
+            "passed": 10,
+            "failed": 2
+          },
+          "edit": {
+            "passed": 15,
+            "failed": 6
+          },
+          "multi_edit": {
+            "passed": 2,
+            "failed": 0
+          },
+          "remove": {
+            "passed": 1,
+            "failed": 0
+          },
+          "plan": {
+            "passed": 2,
+            "failed": 0
+          },
+          "finish": {
+            "passed": 1,
+            "failed": 0
+          }
+        },
+        "tool_calls": [
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "job_output",
+            "ok": true
+          },
+          {
+            "tool": "job_stop",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": false
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": false
+          },
+          {
+            "tool": "remove",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "plan",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "plan",
+            "ok": true
+          },
+          {
+            "tool": "finish",
+            "ok": true
+          }
+        ],
+        "test_result": {
+          "exit_code": 0,
+          "total": 158,
+          "passed": 158,
+          "failed": 0
+        },
+        "check_result": {
+          "exit_code": 0,
+          "warnings": 0,
+          "errors": 0
+        },
+        "stop_reason": {
+          "kind": "finished",
+          "message": "## Result\n\nImplemented a real INI parser/printer for this repo's dialect in the root `ini` package. `moon test` passes **50/50 tests** (the 12 public cases plus 38 spec-derived cases I added), `moon check` reports **0 errors / 0 warnings**, and `moon fmt` has been applied.\n\n### Implementation (root package, single responsibility per file)\n\n| File | Role |\n| --- | --- |\n| `ini.mbt` | Line loop, first-`=`/`:` separator lookup, key validation, entry dispatch, document assembly (global map + section maps) |\n| `text.mbt` | LF/CRLF line splitting (drops the trailing empty segment), whitespace trimming, trailing-backslash-run counting |\n| `section.mbt` | `[name]` header parsing: nesting/unclosed/empty/extra-text rejection, one wrapping quote pair stripped |\n| `value.mbt` | Quoted (double/single) and unquoted carriers, per-carrier escape table, whitespace-preceded inline comments, odd/even backslash continuations joined verbatim |\n| `printer.mbt` | `print`: always-double-quoted values, one `key=value` per line, section names re-quoted only when the parser would trim/unquote them |\n| `error.mbt` | `pub(all) suberror IniError` + `Show`; every message names the 1-based failing line |\n\nKey dialect rules are implemented as general algorithms, not fixtures: first separator wins (`url=http://host:8080/p?a=b` stays whole), inline comments require preceding whitespace, quoted values are single-line with only whitespace/comment after the closing quote, and continuation is decided on raw text by counting the trailing backslash run (so `a\\` continues while `a\\\\` is a literal and a dangling marker is an error).\n\n### Verification\n\n- `moon test`: 50/50 passing — public suite (including both QuickCheck properties) plus `ini_edge_test.mbt` (separators, comments, every escape/carrier, the four-run continuation table, the literal ordering/escape examples from `specs/ini.md`, CRLF, section re-opening, quoted names, `StringView` slices, all documented invalid forms) and `ini_fuzz_test.mbt` (deterministic fuzzing: random text checks *never panics* + `parse(print(parse(text))) == parse(text)`; random documents check `parse(print(doc)) == doc` with values containing separators, markers, quotes, control chars, emoji).\n- `moon check`: clean; it also regenerated `pkg.generated.mbti` (now lists `IniError` alongside `parse`/`print`). Note: `moon info` itself is refused by this environment's process sandbox, so the `.mbti` was refreshed through `moon check`, which performs the same generation.\n- `README.md` documents overview, architecture, parsing strategy, usage, testing, and design decisions; the README usage example is also a passing test.\n\n### Not verifiable here\n\nThe withheld private suite (`*_priv_test.mbt`) cannot be run in this environment; it will be run against this implementation afterwards. Files marked \"do not modify\" (`ini_spec.mbt`, `ini_qc.mbt`, `specs/`, `ini_pub_test.mbt`) were left unchanged apart from `moon fmt`'s formatting pass."
+        }
+      },
+      {
+        "dir": "tasks/ini_run_3",
+        "session_id": "cli-20261129-100600-254-3632f459a362",
+        "steps": 82,
+        "elapsed": 664.207,
+        "tool_call_stats": {
+          "mbtx": {
+            "passed": 39,
+            "failed": 17
+          },
+          "job_output": {
+            "passed": 1,
+            "failed": 0
+          },
+          "write": {
+            "passed": 8,
+            "failed": 3
+          },
+          "remove": {
+            "passed": 2,
+            "failed": 1
+          },
+          "multi_edit": {
+            "passed": 7,
+            "failed": 2
+          },
+          "edit": {
+            "passed": 6,
+            "failed": 0
+          },
+          "plan": {
+            "passed": 2,
+            "failed": 0
+          },
+          "finish": {
+            "passed": 1,
+            "failed": 0
+          }
+        },
+        "tool_calls": [
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "job_output",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "remove",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "remove",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": false
+          },
+          {
+            "tool": "multi_edit",
+            "ok": false
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "plan",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "remove",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": false
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "plan",
+            "ok": true
+          },
+          {
+            "tool": "finish",
+            "ok": true
+          }
+        ],
+        "test_result": {
+          "exit_code": 0,
+          "total": 149,
+          "passed": 149,
+          "failed": 0
+        },
+        "check_result": {
+          "exit_code": 0,
+          "warnings": 0,
+          "errors": 0
+        },
+        "stop_reason": {
+          "kind": "finished",
+          "message": "Implemented a real INI parser/printer for the dialect in `specs/ini.md`, in the root `tonyfettes/ini` package (the `declare pub fn` stubs in `ini_spec.mbt` are now implemented; that file, `ini_qc.mbt`, `ini_pub_test.mbt`, and `specs/` were left untouched).\n\n## What was added\n\n| File | Role |\n| --- | --- |\n| `text.mbt` (125 lines) | Char classes (`is_hspace`, `is_control`, `is_comment_marker`), `split_lines` (LF/CRLF, no phantom trailing line, BOM dropped), bounded scan helpers (`skip_hspace`, `trim_hspace_end`, `text_of`, `count_trailing_backslashes`) |\n| `value.mbt` (186 lines) | `priv enum Carrier {Unquoted, Double, Single}` + one `decoded_escape` table, `decode_escapes`, `comment_start`, `scan_quoted`, `scan_unquoted` |\n| `parser.mbt` (173 lines) | `parse`, document assembly (global map + per-section maps, re-open/last-wins), `scan_section_name`, `scan_entry`, key validation |\n| `printer.mbt` (97 lines) | `print`, `fits_unquoted` carrier choice, double-quote escaping |\n| `ini_extra_test.mbt` | 29 spec-derived tests + exhaustive fuzz test + real-world samples (git config, systemd, php.ini) |\n| `README.md`, `README.mbt.md` | Overview, architecture, algorithms, usage, testing, design decisions/limits |\n\n## Key semantics implemented\n- First `=`/`:` is the separator; keys trimmed, non-empty, no control chars, escapes never decoded; values may be empty.\n- Sections: trimmed names, one wrapping quote pair stripped, nested/missing brackets and empty names rejected, repeated header re-opens, duplicate keys last-wins.\n- `;`/`#`: full-line comments, and inline only when preceded by whitespace (`#ff0000` and `a;b` survive); quoted values keep markers verbatim.\n- Per-carrier escape tables exactly as specified, every other `\\x` kept as written (so `C:\\Program` is itself).\n- Continuation decided on the raw line by counting the trailing backslash run (odd = marker, even = literals), joined directly with the whitespace before the marker kept; a marker with no following line is an error; a continued line contributes text, not syntax.\n- Quoted values close on their own line, must be followed by only whitespace/an optional comment; unterminated/mismatched quotes and text after the closing quote raise.\n\n## Verification\n- `moon fmt --check` — clean.\n- `moon check --deny-warn` — 0 errors, 0 warnings (interface `pkg.generated.mbti` unchanged: only `parse`, `print`, `Doc`).\n- `moon test --deny-warn` — 41/41 pass, i.e. all 12 public tests (including the 300-document round-trip property test) plus my 29 tests, one of which fuzzes every string of up to 4 chars over `a = \" ' \\ \\n \\r ; # space [ ]` and asserts `parse` never panics and that every accepted document satisfies `parse(print(doc)) == doc`.\n\nNot verified: the withheld private suite (108 cases) cannot be run here. Where `specs/ini.md` is silent I chose and documented a behavior (trailing comment allowed after a header; tab counted as a control char in keys; a lone `\\r` is content; `print` prefers the unquoted carrier and writes `key=value`/`[section]` with no decoration)."
+        }
+      }
+    ]
+  }
+]
