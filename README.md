@@ -1,4 +1,4 @@
-# SWE-AGI for SeekMoon
+# SWE-AGI for OpenSeek
 
 This repository holds a updated version of the
 [SWE-AGI](https://github.com/moonbitlang/SWE-AGI) and the workflows that run
