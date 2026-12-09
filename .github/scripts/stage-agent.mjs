@@ -58,6 +58,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   console.log(JSON.stringify(manifest, null, 2));
   if (process.env.GITHUB_ENV) {
     await appendFile(process.env.GITHUB_ENV, `OPENSEEK_AGENT=${bundle.agent}\n` +
-      (bundle.share ? `OPENSEEK_REFERENCES=${bundle.share}\n` : ""));
+      (bundle.share
+        ? `OPENSEEK_REFERENCES=${bundle.share}\nOPENSEEK_RESOURCES_DIR=${bundle.share}\n`
+        : "OPENSEEK_RESOURCES_DIR=\n"));
   }
 }
