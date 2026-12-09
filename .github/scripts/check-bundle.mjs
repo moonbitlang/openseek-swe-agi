@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { once } from "node:events";
-import { mkdtemp, rm, stat, writeFile } from "node:fs/promises";
+import { mkdtemp, realpath, rm, stat, writeFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -19,6 +19,7 @@ catch (error) {
   console.log("Skipping read workflow check for a historical ref without read.mbtx");
   process.exit(0);
 }
+const expectedResources = await realpath(process.env.OPENSEEK_REFERENCES);
 const directory = await mkdtemp(join(tmpdir(), "openseek-bundle-check-"));
 const marker = "BUNDLED-READ-SMOKE-OK";
 await writeFile(join(directory, "sample.txt"), marker + "\n");
@@ -31,6 +32,14 @@ const server = createServer(async (request, response) => {
     const { messages } = JSON.parse(body);
     requests++;
     assert.ok(requests <= 2, "Unexpected extra model request");
+    if (requests === 1) {
+      const system = messages.find(message => message.role === "system")?.content ?? "";
+      assert.ok(
+        system.includes(`Bundled resources: ${expectedResources}`) ||
+          system.includes(`OPENSEEK_REFERENCES: ${expectedResources}`),
+        `Expected staged bundled resources ${expectedResources} in system prompt`,
+      );
+    }
     if (requests === 2) {
       const result = messages.findLast(message => message.role === "tool");
       assert.ok(result?.content.includes(`1 |${marker}`), `Bundled read failed: ${result?.content}`);
@@ -59,7 +68,7 @@ try {
     "--api-key", "bundle-smoke", "--model", "deepseek-v4-flash",
     "--api-url", `http://127.0.0.1:${server.address().port}/chat/completions`,
     "--max-steps", "2", "--mcp-config", "", "--no-session", "Read sample.txt, then finish.",
-  ], { cwd: directory, env: { ...process.env, DEEPSEEK: "bundle-smoke", OPENSEEK_RETRY_ATTEMPTS: "1" },
+  ], { cwd: directory, env: { ...process.env, DEEPSEEK: "bundle-smoke", OPENSEEK_RETRY_ATTEMPTS: "1", OPENSEEK_RESOURCES_DIR: process.env.OPENSEEK_REFERENCES },
     stdio: ["ignore", "pipe", "pipe"], timeout: 120_000, killSignal: "SIGKILL" });
   child.stdout.on("data", data => { output += data; });
   child.stderr.on("data", data => { output += data; });

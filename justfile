@@ -5,7 +5,7 @@ default:
 # Requires DEEPSEEK to be set; runs land in tasks/<task>_run_<i>.
 run task *args:
     @test -n "${DEEPSEEK:-}" || { echo "DEEPSEEK is not set (export DEEPSEEK=sk-...)"; exit 1; }
-    cd openseek && moon run --target native cmd/openseek -- run \
+    cd openseek && OPENSEEK_RESOURCES_DIR="$PWD/share" moon run --target native cmd/openseek -- run \
         --dir ../tasks/{{ task }} \
         --model deepseek-v4-flash \
         --max-steps 160 \
