@@ -1,0 +1,565 @@
+[
+  {
+    "date": "2026-12-30",
+    "run": "135",
+    "adhoc": false,
+    "os": "windows",
+    "target": "native",
+    "openseek_commit": "cd9052d0003459509cf49efcecb0d18464bd968d",
+    "task": "ini",
+    "passed": 3,
+    "runs": [
+      {
+        "dir": "tasks/ini_run_1",
+        "session_id": "cli-20261230-100558-863-69608be44082",
+        "steps": 29,
+        "elapsed": 328.356,
+        "tool_call_stats": {
+          "mbtx": {
+            "passed": 16,
+            "failed": 6
+          },
+          "web_search": {
+            "passed": 2,
+            "failed": 0
+          },
+          "write": {
+            "passed": 5,
+            "failed": 0
+          },
+          "multi_edit": {
+            "passed": 2,
+            "failed": 0
+          },
+          "edit": {
+            "passed": 3,
+            "failed": 1
+          }
+        },
+        "tool_calls": [
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "web_search",
+            "ok": true
+          },
+          {
+            "tool": "web_search",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          }
+        ],
+        "test_result": {
+          "exit_code": 0,
+          "total": 129,
+          "passed": 129,
+          "failed": 0
+        },
+        "check_result": {
+          "exit_code": 0,
+          "warnings": 0,
+          "errors": 0
+        },
+        "stop_reason": {
+          "kind": "finished",
+          "message": "Implemented the MoonBit INI parser and printer.\n\n- Added `ini_scanner.mbt`, `ini_parser.mbt`, and `ini_printer.mbt` implementing `@ini.parse` and `@ini.print`.\n- Supports LF/CRLF, comments, sections including quoted/re-opened sections, first-separator key/value parsing, quoted/unquoted escapes, inline comments, backslash continuations, and required validation errors.\n- Added edge-case coverage in `ini_edge_test.mbt`.\n- Documented architecture, usage, testing, and design decisions in `README.md`.\n- Ran `moon fmt` and `moon test`: all 21 tests pass with zero warnings."
+        }
+      },
+      {
+        "dir": "tasks/ini_run_2",
+        "session_id": "cli-20261230-100558-930-83329a383e34",
+        "steps": 41,
+        "elapsed": 375.941,
+        "tool_call_stats": {
+          "mbtx": {
+            "passed": 24,
+            "failed": 5
+          },
+          "job_stop": {
+            "passed": 1,
+            "failed": 0
+          },
+          "write": {
+            "passed": 6,
+            "failed": 0
+          },
+          "edit": {
+            "passed": 3,
+            "failed": 1
+          },
+          "multi_edit": {
+            "passed": 2,
+            "failed": 0
+          },
+          "finish": {
+            "passed": 1,
+            "failed": 0
+          }
+        },
+        "tool_calls": [
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "job_stop",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "multi_edit",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "edit",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "finish",
+            "ok": true
+          }
+        ],
+        "test_result": {
+          "exit_code": 0,
+          "total": 136,
+          "passed": 136,
+          "failed": 0
+        },
+        "check_result": {
+          "exit_code": 0,
+          "warnings": 0,
+          "errors": 0
+        },
+        "stop_reason": {
+          "kind": "finished",
+          "message": "Implemented a general INI parser and printer for the repository dialect.\n\nFiles added/changed:\n- `scanner.mbt` — line splitting (LF/CRLF), trimming, separator/control checks, comment stripping, escape decoding per value carrier, quoted-value scanning, section-header validation/parsing.\n- `parser.mbt` — document assembly, sections/re-opening, key/value insertion with last-wins semantics, backslash continuation handling.\n- `printer.mbt` — double-quoted value serialization with escaping and section/name output for round-tripping.\n- `ini_extra_test.mbt` — regression tests covering spec edge cases, escapes, continuations, errors, CRLF, and print round-trips.\n- `ini_stress_test.mbt` — 3000-case quickcheck round-trip stress test.\n- `README.md` — documentation of architecture, parsing rules, usage, testing, and design decisions.\n\nVerification:\n- `moon check`: 0 errors, 0 warnings\n- `moon fmt --check`: clean\n- `moon test`: 28/28 tests passed (including public tests and property tests)\n\nNote: `moon info` was blocked by the sandbox command policy, but `pkg.generated.mbti` already matches the required `parse`, `print`, and `Doc` API and was left consistent with the implementation."
+        }
+      },
+      {
+        "dir": "tasks/ini_run_3",
+        "session_id": "cli-20261230-100559-005-6924fec5a0cc",
+        "steps": 24,
+        "elapsed": 226.877,
+        "tool_call_stats": {
+          "mbtx": {
+            "passed": 11,
+            "failed": 7
+          },
+          "write": {
+            "passed": 7,
+            "failed": 1
+          },
+          "finish": {
+            "passed": 1,
+            "failed": 0
+          }
+        },
+        "tool_calls": [
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": false
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "write",
+            "ok": true
+          },
+          {
+            "tool": "mbtx",
+            "ok": true
+          },
+          {
+            "tool": "finish",
+            "ok": true
+          }
+        ],
+        "test_result": {
+          "exit_code": 0,
+          "total": 130,
+          "passed": 130,
+          "failed": 0
+        },
+        "check_result": {
+          "exit_code": 0,
+          "warnings": 0,
+          "errors": 0
+        },
+        "stop_reason": {
+          "kind": "finished",
+          "message": "Implemented the INI parser in MoonBit for the repository dialect.\n\nKey files added:\n- `scanner.mbt` — line splitting (LF/CRLF), character classes, safe trimming/slicing helpers\n- `value.mbt` — quoted/unquoted value parsing, per-carrier escape decoding, inline comments, backslash continuations\n- `parser.mbt` — section header parsing, key/value assembly, duplicate last-wins and section reopening\n- `printer.mbt` — round-trippable serialization using double-quoted escaped values\n- `ini_extra_test.mbt` — additional edge-case tests derived from `specs/ini.md`\n- `README.md` — implementation documentation\n\nVerification:\n- `moon fmt` completed\n- `moon check` passed with no warnings\n- `moon test`: 22/22 tests passed (public tests plus added edge-case tests, including QuickCheck round-trip and no-panic properties)\n\nThe protected files (`ini_spec.mbt`, `ini_qc.mbt`, `specs/`, `ini_pub_test.mbt`) were left unchanged."
+        }
+      }
+    ]
+  }
+]
